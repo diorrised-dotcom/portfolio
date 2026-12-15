@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>diorrised – web apps, API integrations & AI tools</title>
+<meta name="description" content="Portfolio: deployed web apps, API integrations, AI tools and Roblox game development.">
+<style>
+  :root { --ink:#171614; --muted:#67615a; --paper:#f4f0e8; --card:#fffdf8; --line:#e0d8ca; --accent:#2f5d50; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:ui-sans-serif,system-ui,"Segoe UI",sans-serif; line-height:1.6; }
+  main { max-width:880px; margin:0 auto; padding:72px 22px 48px; }
+  .eyebrow { text-transform:uppercase; letter-spacing:.14em; font-size:12px; font-weight:700; color:var(--accent); margin:0 0 10px; }
+  h1 { font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:clamp(36px,7vw,60px); line-height:1.05; margin:0 0 18px; }
+  .lede { font-size:19px; color:var(--muted); max-width:620px; margin:0 0 26px; }
+  .links a, .card a { color:var(--accent); font-weight:600; text-decoration:none; border-bottom:1px solid currentColor; }
+  .links { display:flex; gap:22px; flex-wrap:wrap; }
+  h2 { font-size:14px; text-transform:uppercase; letter-spacing:.1em; margin:64px 0 18px; }
+  .grid { display:grid; gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px 26px; }
+  .card h3 { font-family:Georgia,serif; font-weight:400; font-size:26px; margin:0 0 6px; }
+  .card p { margin:0 0 14px; color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; padding:0; list-style:none; }
+  .tags li { font-size:13px; padding:3px 10px; border-radius:999px; background:#e9efe9; color:var(--accent); }
+  .card .links { gap:18px; font-size:15px; }
+  .skills { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+  .skills div { border-top:2px solid var(--ink); padding-top:10px; }
+  .skills h3 { font-size:15px; margin:0 0 4px; }
+  .skills p { margin:0; color:var(--muted); font-size:15px; }
+  footer { margin-top:72px; font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Portfolio</p>
+  <h1>I build, connect and deploy web apps.</h1>
+  <p class="lede">Junior developer focused on shipping: live web apps, API integrations with keys kept safely on the server, AI-powered tools, and Roblox games and 3D asset pipelines.</p>
+  <p class="links">
+    <a href="https://github.com/diorrised-dotcom">GitHub</a>
+  </p>
+
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>BioAtlas</h3>
+      <p>A biodiversity mapping web app: an interactive map of plant and animal sightings, a species explorer, an impact dashboard and a contribution form, with live data from the GBIF API.</p>
+      <ul class="tags"><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Leaflet</li><li>GBIF API</li><li>Wikimedia API</li><li>Netlify</li></ul>
+      <p class="links"><a href="https://meek-tapioca-8c08f2.netlify.app">Live demo</a><a href="https://github.com/diorrised-dotcom/BioAtlas">Code</a></p>
+    </article>
+
+    <article class="card">
+      <h3>JobFit AI</h3>
+      <p>Paste a job advert and your skills: an AI scores the match, lists gaps and drafts honest cover-letter lines. The AI API key lives only in a server-side function, never in the browser.</p>
+      <ul class="tags"><li>JavaScript</li><li>Netlify Functions</li><li>Claude API</li><li>API key security</li></ul>
+      <p class="links"><a href="#" data-todo="jobfit-live">Live demo</a><a href="https://github.com/diorrised-dotcom/jobfit-ai">Code</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Roblox games & UGC pipeline</h3>
+      <p>Roblox experiences built in Studio, plus an automated pipeline that takes 3D models from Blender, optimises them under Roblox's limits and uploads them through the Roblox Open Cloud API.</p>
+      <ul class="tags"><li>Luau</li><li>Roblox Studio</li><li>Blender</li><li>Open Cloud API</li><li>Automation</li></ul>
+    </article>
+  </div>
+
+  <h2>What I work with</h2>
+  <div class="skills">
+    <div><h3>Deployment</h3><p>Netlify, GitHub, build tooling (npm, Vite), custom site settings and access control.</p></div>
+    <div><h3>APIs & integrations</h3><p>REST APIs, API keys and environment variables, server-side functions, error handling.</p></div>
+    <div><h3>AI tools</h3><p>Prompting, AI APIs in apps, AI coding assistants, plugins and MCP tool integrations.</p></div>
+  </div>
+
+  <footer>© 2026 diorrised · Built by hand, hosted on Netlify.</footer>
+</main>
+</body>
+</html>
